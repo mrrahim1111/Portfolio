@@ -178,7 +178,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     id: "exp-datai2i",
     role: "Business Development Executive",
     organization: "DATAi2i",
-    period: "Dec 2026 — Feb 2027",
+    period: "Dec 2026 — Present",
     description:
       "Focused on B2B lead generation, international client research, market analysis, and identifying business opportunities. Gained practical experience in client prospecting, professional outreach, and understanding business requirements in the IT services industry.",
     accent: "cyan",
