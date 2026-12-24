@@ -1,26 +1,114 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-void: #070816;
+  --surface-lowest: #04050f;
+  --surface-low: #0c0e24;
+  --surface: #111430;
+  --surface-high: #191d42;
+  --surface-highest: #222757;
+  --accent-cyan: #22d3ee;
+  --accent-sky: #38bdf8;
+  --accent-blue: #3b82f6;
+  --accent-violet: #c084fc;
+  --text-primary: #eef2ff;
+  --text-secondary: #a5b4d4;
+  --outline: #3b3f6e;
+  --outline-variant: #272b54;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg-void);
+  --color-foreground: var(--text-primary);
+  --color-surface-lowest: var(--surface-lowest);
+  --color-surface-low: var(--surface-low);
+  --color-surface: var(--surface);
+  --color-surface-high: var(--surface-high);
+  --color-surface-highest: var(--surface-highest);
+  --color-cyan-neon: var(--accent-cyan);
+  --color-sky-electric: var(--accent-sky);
+  --color-blue-electric: var(--accent-blue);
+  --color-violet-glow: var(--accent-violet);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+
+  --font-display: var(--font-blinker), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-ubuntu-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ubuntu-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-ubuntu-sans), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(34, 211, 238, 0.3);
+  color: #eef2ff;
+}
+
+/* Dark Glassmorphism Card */
+.glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(17, 20, 48, 0.82) 0%,
+    rgba(12, 14, 36, 0.88) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Neon Cyan Glow Utilities */
+.glow-cyan-sm {
+  box-shadow: 0 0 16px rgba(34, 211, 238, 0.25);
+}
+
+.glow-cyan-md {
+  box-shadow: 0 0 24px rgba(34, 211, 238, 0.35), 0 0 48px rgba(59, 130, 246, 0.14);
+}
+
+.glow-cyan-lg {
+  box-shadow: 0 0 32px rgba(34, 211, 238, 0.45), 0 0 64px rgba(59, 130, 246, 0.2);
+}
+
+/* Subtle Grid Overlay */
+.bg-cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #04050f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272b54;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #22d3ee;
 }

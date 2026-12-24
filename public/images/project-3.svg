@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="p3bg" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#0D486B" stop-opacity="0.8"/>
+      <stop offset="65%" stop-color="#071128" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#04050F" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <filter id="p3glow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#p3bg)"/>
+  <g filter="url(#p3glow)">
+    <path d="M80 225 C160 110, 240 340, 320 225 C400 110, 480 340, 560 225 C640 110, 700 290, 720 225" stroke="url(#waveGrad)" stroke-width="3.5" fill="none"/>
+    <path d="M80 225 C160 155, 240 295, 320 225 C400 155, 480 295, 560 225 C640 155, 700 265, 720 225" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+    <path d="M80 225 C160 290, 240 160, 320 225 C400 290, 480 160, 560 225 C640 290, 700 185, 720 225" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="2" fill="none"/>
+  </g>
+  <g stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1">
+    <line x1="80" y1="225" x2="720" y2="225"/>
+  </g>
+</svg>
